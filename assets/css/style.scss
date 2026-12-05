@@ -910,3 +910,24 @@ body .site-header__inner nav a[aria-current] {color:#20231f;text-decoration:unde
  body .site-header__inner .site-brand .site-brand__publication {font-size:13px}
  body .site-header__inner nav {width:100%;justify-content:space-between;gap:6px;font-size:13px}
 }
+
+body :is(.portfolio-header,.site-header__inner) {
+ box-sizing:border-box;width:100%;max-width:none;margin:0;min-height:0;height:72px;
+ padding:0 Max(clamp(20px,4vw,48px),calc((100% - 1152px)/2));
+ flex-direction:row;align-items:center;justify-content:space-between;gap:8px;
+}
+body .portfolio-header {height:73px}
+body :is(.portfolio-header,.site-header__inner) :is(.portfolio-brand,.site-brand) {align-self:center;align-items:baseline;gap:12px}
+body :is(.portfolio-header,.site-header__inner) nav {width:auto;gap:clamp(14px,2vw,28px);font-size:14px}
+body :is(.portfolio-header,.site-header__inner) nav a {display:flex;align-items:center;min-height:44px}
+@media(max-width:704px){
+ body :is(.portfolio-header,.site-header__inner) {height:56px;padding-inline:clamp(10px,4vw,20px)}
+ body .portfolio-header {height:57px}
+ body :is(.portfolio-header,.site-header__inner) nav {gap:clamp(10px,3vw,18px);font-size:13px}
+}
+@media(max-width:540px){
+ body .portfolio-header .portfolio-brand .portfolio-role,body .site-header__inner .site-brand .site-brand__publication {display:none}
+}
+@media(max-width:360px){
+ body :is(.portfolio-header,.site-header__inner) nav {gap:9px;font-size:12px}
+}
