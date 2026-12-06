@@ -931,3 +931,11 @@ body :is(.portfolio-header,.site-header__inner) nav a {display:flex;align-items:
 @media(max-width:360px){
  body :is(.portfolio-header,.site-header__inner) nav {gap:9px;font-size:12px}
 }
+
+@media (max-width:64rem) {
+  .mobile-toc {top:73px;background:var(--color-canvas);border-top:0}
+  .mobile-toc::before {content:"";position:absolute;inset:-1px calc(50% - 50vw) 0;background:var(--color-canvas);z-index:-1;pointer-events:none}
+}
+@media (max-width:704px) {
+  .mobile-toc {top:57px}
+}
